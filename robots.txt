@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://visodev0.github.io/proyecto-gato/sitemap.xml
